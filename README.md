@@ -2,7 +2,7 @@
 
 Cofounder & App Lead at **Nada** — a network-trust matrimonial app where brokers
 and matchmakers introduce partner-seekers through real social graphs.
-Building the Flutter client; cofounder builds the Vert.x + Neo4j backend.
+Building the Flutter client.
 
 ### Background
 - B.Tech + M.Tech, Information Technology — IIIT Gwalior (2018–2023)
