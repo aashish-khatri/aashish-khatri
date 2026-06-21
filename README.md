@@ -1,6 +1,6 @@
 ## Aashish Khatri
 
-Cofounder & App Lead at **Nada** — a network-trust matrimonial app where brokers
+App Lead at **Nada** — a network-trust matrimonial app where brokers
 and matchmakers introduce partner-seekers through real social graphs.
 Building the Flutter client.
 
